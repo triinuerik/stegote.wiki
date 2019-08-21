@@ -1,4 +1,4 @@
-# French installation guide
+# Guide d'installation en français
 
 Pour pouvoir utiliser le package jpeg de la librairie python pysteg
 
